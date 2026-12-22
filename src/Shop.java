@@ -22,6 +22,8 @@ public class Shop {
             System.out.print("Podaj ile '" + products[i] + "' w cenie " + prices[i] + " zł/szt potrzebujesz: ");
             quantity[i] = scanner.nextInt();
         }
+
+
         for (int i = 0; i < products.length; i++) {
             if (quantity[i] > 0) {
                 double itemTotal = Calculator.multiply(prices[i], quantity[i]);
