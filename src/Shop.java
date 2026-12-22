@@ -31,7 +31,7 @@ public class Shop {
 
                 if (age < 18 && products[i].equalsIgnoreCase("Piwo")) {
                     System.out.println("Masz poniżej 18 lat – pomijam produkt: " + products[i]);
-                    continue;
+
                 }
             }
         }
