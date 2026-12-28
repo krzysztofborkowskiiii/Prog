@@ -6,7 +6,7 @@ import java.time.LocalDate;
 public class Main {
     public static void main(String[] args) {
 
-        Product[] products = {new Product("PANASONIC", 1000, "TV")};
+        Product[] products = {new Product("SONY", 1000, "TV")};
         for (Product p : products) {
             p.getDescription();
         }
