@@ -11,29 +11,29 @@ public class Product {
     }
 
 
-        public String getName () {
-            return name;
-        }
+    public String getName() {
+        return name;
+    }
 
-        public double getPrice () {
-            return price;
-        }
+    public double getPrice() {
+        return price;
+    }
 
-        public String getCategory () {
-            return category;
-        }
+    public String getCategory() {
+        return category;
+    }
 
-        public void setName (String name){
-            this.name = name;
-        }
+    public void setName(String name) {
+        this.name = name;
+    }
 
-        public void setPrice (double price){
-            this.price = price;
-        }
+    public void setPrice(double price) {
+        this.price = price;
+    }
 
-        public void setCategory (String category){
-            this.category = category;
-        }
+    public void setCategory(String category) {
+        this.category = category;
+    }
 
     public void getDescription() {
         System.out.println("Your product: " + getName() + ". Price: " + getPrice() + " zł. Category of the product: "
