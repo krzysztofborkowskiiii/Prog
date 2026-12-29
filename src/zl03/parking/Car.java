@@ -43,7 +43,7 @@ public class Car {
     }
 public void drive(double km) {
         this.mileage = this.mileage + km;
-        System.out.println(brand + " " + model + " przejechano " + km + " km.");
+        System.out.println(getBrand() + " " + getModel() + " przejechano " + km + " km.");
 }
 public static int getTotalCars() {
         return totalCars;
