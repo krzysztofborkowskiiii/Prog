@@ -52,6 +52,10 @@ public class Car {
         return totalCars;
     }
 
+    public boolean carInspection() {
+        return year < 2015 || mileage > 10000;
+    }
+
     public String getDescription() {
         return "Car brand: " + getBrand() + ", model: " + getModel() + ", production year: " + getYear() +
                 ", mileage: " + getMileage() + "km.";
