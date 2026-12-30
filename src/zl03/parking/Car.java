@@ -24,12 +24,10 @@ public class Car {
     }
 
     public String getModel() {
-
         return model;
     }
 
     public int getYear() {
-
         return year;
     }
 
@@ -38,14 +36,24 @@ public class Car {
     }
 
     public void setMileage(double mileage) {
-
         this.mileage = mileage;
     }
-public void drive(double km) {
-        this.mileage = this.mileage + km;
-        System.out.println(getBrand() + " " + getModel() + " przejechano " + km + " km.");
-}
-public static int getTotalCars() {
+
+    public Car drive(double km) {
+        if (km <= 0) {
+            return this;
+        }
+        mileage = mileage + km;
+        System.out.println(getBrand() + " " + getModel() + " drove " + km + " km.");
+        return this;
+    }
+
+    public static int getTotalCars() {
         return totalCars;
-}
+    }
+
+    public String getDescription() {
+        return "Car brand: " + getBrand() + ", model: " + getModel() + ", production year: " + getYear() +
+                ", mileage: " + getMileage() + "km.";
+    }
 }
